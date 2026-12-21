@@ -4,19 +4,6 @@
 
 Explore how driver and constructor performance changed across the 2024 Formula 1 season using race-level points data. The project focuses on comparing performance across events and identifying patterns that are not visible from a single race result.
 
-## Business and Analytical Perspective
-
-Competitive performance is shaped by consistency as well as individual event outcomes. This analysis uses season-level comparisons to examine how constructor results varied across circuits and races.
-
-**Capabilities demonstrated**
-- Data inspection and preparation
-- Wide-to-long data transformation
-- Grouping and aggregation for comparative analysis
-- Competitive performance comparison
-- Communicating patterns through interactive visualisation
-
-**Portfolio themes:** Competitive analysis · Performance measurement · Analytical reasoning · Data-driven insights
-
 ## Dataset
 
 The dataset contains race-wise points scored by drivers and constructors during the 2024 season. Each race was originally represented as a separate column and was converted into an analysis-ready long format.
